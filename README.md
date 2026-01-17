@@ -1,7 +1,3 @@
-## Hi there 👋
-
-**DevPedroSilva1/DevPedroSilva1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 <h1 align="left">Olá 👋, como vai?</h1>
 
 <p align="left">My name is Pedro and I'm just someone from the internet.</p>
